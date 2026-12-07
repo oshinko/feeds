@@ -656,4 +656,240 @@ URL:https://help.unext.jp/info-video/detail/info137c
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:boxing-799358-20261203-nakajima-vs-owan@feeds.osnk
+DTSTAMP:20261207T070418Z
+LAST-MODIFIED:20261207T070418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:中嶋 一輝 vs 大湾 硫斗
+DESCRIPTION:対象選手: 中嶋 一輝 / 対戦相手: 大湾 硫斗 / OPB
+ F東洋太平洋フェザー級王座決定10回戦 / 興行: Lemino BOXIN
+ G PHOENIX BATTLE 164 / 会場: 後楽園ホール / 興行開始: 17:45（
+ 個別の試合開始時刻ではない）
+URL:https://d-dreamsports.jp/match/24
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boxing-923910-20261203-kitani-vs-watanabe@feeds.osnk
+DTSTAMP:20261207T070418Z
+LAST-MODIFIED:20261207T070418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:木谷 陸 vs 渡邊 海
+DESCRIPTION:対象選手: 木谷 陸 / 対戦相手: 渡邊 海 / スーパ
+ ーフェザー級1000万円トーナメント決勝・日本同級最強
+ 挑戦者決定8回戦 / 興行: Lemino BOXING PHOENIX BATTLE 164 / 会場
+ : 後楽園ホール / 興行開始: 17:45（個別の試合開始時刻
+ ではない）
+URL:https://d-dreamsports.jp/match/24
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boxing-1207260-20261205-takahashi-vs-matsari@feeds.osnk
+DTSTAMP:20261207T070418Z
+LAST-MODIFIED:20261207T070418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:髙橋 麗斗 vs ティーラナン・マートサーリー
+DESCRIPTION:対象選手: 髙橋 麗斗 / 対戦相手: ティーラナン
+ ・マートサーリー / WBOアジアパシフィック・ライト級
+ タイトルマッチ10回戦 / 興行: DYNAMIC GLOVE on U-NEXT Vol.50 / 
+ 会場: 後楽園ホール / 興行開始: 17:45（個別の試合開始
+ 時刻ではない）
+URL:https://jbc.or.jp/wp_jbc/wp-content/uploads/2026/11/1205.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boxing-864506-20261205-lee-vs-suzuki@feeds.osnk
+DTSTAMP:20261207T070418Z
+LAST-MODIFIED:20261207T070418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:李 健太 vs 鈴木 雅弘
+DESCRIPTION:対象選手: 李 健太 / 対戦相手: 鈴木 雅弘 / WBOア
+ ジアパシフィック・スーパーライト級タイトルマッチ10
+ 回戦 / 興行: DYNAMIC GLOVE on U-NEXT Vol.50 / 会場: 後楽園ホー
+ ル / 興行開始: 17:45（個別の試合開始時刻ではない）
+URL:https://jbc.or.jp/wp_jbc/wp-content/uploads/2026/11/1205.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boxing-1197031-20261206-ito-vs-tsuji@feeds.osnk
+DTSTAMP:20261207T070418Z
+LAST-MODIFIED:20261207T070418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:伊藤 千飛 vs 辻 永遠
+DESCRIPTION:対象選手: 伊藤 千飛 / WBOアジアパシフィック・
+ バンタム級タイトルマッチ兼日本同級最強挑戦者決定10
+ 回戦 / 興行: DYNAMIC GLOVE on U-NEXT 特別編 / 会場: 住吉スポ
+ ーツセンター / 興行・配信開始: 15:00（個別の試合開始
+ 時刻ではない）
+URL:https://jbc.or.jp/wp_jbc/wp-content/uploads/2026/12/1206.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boxing-740239-20261206-shimomachi-vs-nunez@feeds.osnk
+DTSTAMP:20261207T070418Z
+LAST-MODIFIED:20261207T070418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:下町 俊貴 vs ルイス・レイナルド・ヌニェス
+DESCRIPTION:対象選手: 下町 俊貴 / IBF世界フェザー級挑戦者
+ 決定12回戦 / 会場: Desert Diamond Arena（米国アリゾナ州グ
+ レンデール） / 現地12月5日開催。プレリム開始は米東
+ 部時間18:00、日本時間12月6日08:00（個別の試合開始時刻
+ ではない）。
+URL:https://www.premierboxingchampions.com/bouts/296961
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boxing-1013365-20261212-reito-tsutsumi-vs-fazeldin@feeds.osnk
+DTSTAMP:20261207T070418Z
+LAST-MODIFIED:20261207T070418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:堤 麗斗 vs ムヒーブ・ファゼルディン
+DESCRIPTION:対象選手: 堤 麗斗 / 興行: Fury vs Joshua 前座 / 会
+ 場: Principality Stadium（英国カーディフ） / 現地12月11日開
+ 催、日本時間12月12日。前座配信開始は05:00 JST予定（Netf
+ lix公式TikTok・The Ring公式SNS）。個別の試合開始時刻未定
+ 。 ノンタイトル8回戦。
+URL:https://www.ringmagazine.com/news/7c4tt1boXkPViRZdGGOGlz
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boxing-863092-20261212-hayato-tsutsumi-vs-pasillas@feeds.osnk
+DTSTAMP:20261207T070418Z
+LAST-MODIFIED:20261207T070418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:堤 駿斗 vs ヴィック・パシラス
+DESCRIPTION:対象選手: 堤 駿斗 / 興行: Fury vs Joshua 前座 / 会
+ 場: Principality Stadium（英国カーディフ） / 現地12月11日開
+ 催、日本時間12月12日。前座配信開始は05:00 JST予定（Netf
+ lix公式TikTok・The Ring公式SNS）。個別の試合開始時刻未定
+ 。 WBA世界スーパーフェザー級最終挑戦者決定戦。
+URL:https://www.ringmagazine.com/news/7c4tt1boXkPViRZdGGOGlz
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boxing-718508-20261220-talk-show-omura@feeds.osnk
+DTSTAMP:20261207T070418Z
+LAST-MODIFIED:20261207T070418Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Tokyo:20261220T172800
+SUMMARY:中谷 潤人 トークショー（大村）
+DESCRIPTION:対象選手: 中谷 潤人 / 開始: 17:28（日本時間） /
+  終了時刻未発表。
+LOCATION:ボートレース大村 イベントホール（長崎県大村
+ 市）
+URL:https://omurakyotei.jp/special/2026grandprix/gp-event/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boxing-1071015-20261231-kira-vs-vargas@feeds.osnk
+DTSTAMP:20261207T070418Z
+LAST-MODIFIED:20261207T070418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:吉良 大弥 vs ファン・カルロス・バルガス
+DESCRIPTION:対象選手: 吉良 大弥 / WBA世界フライ級王座決定
+ 12回戦 / 興行: U-NEXT BOXING 大晦日編 / 会場: EBARA WAVE アリ
+ ーナおおた / 興行開始: 13:00予定（会場案内） / 配信: U-
+ NEXT 14:00予定（視聴ページ掲載。個別の試合開始時刻で
+ はない） / 試合開始時刻未定。
+URL:https://prtimes.jp/main/html/rd/p/000003048.000031998.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boxing-483786-20261231-ioka-vs-gaballo@feeds.osnk
+DTSTAMP:20261207T070418Z
+LAST-MODIFIED:20261207T070418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:井岡 一翔 vs レイマート・ガバリョ
+DESCRIPTION:対象選手: 井岡 一翔 / IBF世界バンタム級2位決
+ 定戦 / 興行: U-NEXT BOXING 大晦日編 / 会場: EBARA WAVE アリー
+ ナおおた / 興行開始: 13:00予定（会場案内） / 配信: U-NEX
+ T 14:00予定（視聴ページ掲載。個別の試合開始時刻では
+ ない） / 試合開始時刻未定。
+URL:https://www.vsppromotions.com/post/five-weight-dream-a-filipino-stands-
+ in-the-way
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boxing-518213-20261231-oguni-vs-santisima@feeds.osnk
+DTSTAMP:20261207T070418Z
+LAST-MODIFIED:20261207T070418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:小國 以載 vs アレックス・サンティシマ・ジュニ
+ ア
+DESCRIPTION:対象選手: 小國 以載 / スーパーバンタム級8回
+ 戦 / 興行: U-NEXT BOXING 大晦日編 / 会場: EBARA WAVE アリーナ
+ おおた / 興行開始: 13:00予定（会場案内） / 配信: U-NEXT 1
+ 4:00予定（視聴ページ掲載。個別の試合開始時刻ではな
+ い） / 試合開始時刻未定。
+URL:https://prtimes.jp/main/html/rd/p/000003048.000031998.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boxing-691593-20261231-higa-vs-rondon@feeds.osnk
+DTSTAMP:20261207T070418Z
+LAST-MODIFIED:20261207T070418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:比嘉 大吾 vs ヨンナイケル・ロンドン
+DESCRIPTION:対象選手: 比嘉 大吾 / 119ポンド契約8回戦 / 興
+ 行: U-NEXT BOXING 大晦日編 / 会場: EBARA WAVE アリーナおおた
+  / 興行開始: 13:00予定（会場案内） / 配信: U-NEXT 14:00予
+ 定（視聴ページ掲載。個別の試合開始時刻ではない） /
+  試合開始時刻未定。
+URL:https://prtimes.jp/main/html/rd/p/000003048.000031998.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boxing-747308-20261231-taniguchi-vs-tba@feeds.osnk
+DTSTAMP:20261207T070418Z
+LAST-MODIFIED:20261207T070418Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:谷口 将隆 vs 対戦相手未定
+DESCRIPTION:対象選手: 谷口 将隆 / 出場予定。対戦相手・8
+ 回戦 / 興行: U-NEXT BOXING 大晦日編 / 会場: EBARA WAVE アリー
+ ナおおた / 興行開始: 13:00予定（会場案内） / 配信: U-NEX
+ T 14:00予定（視聴ページ掲載。個別の試合開始時刻では
+ ない） / 試合開始時刻未定。
+URL:https://www.watanabegym.com/schedule/plan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
