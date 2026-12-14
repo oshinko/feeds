@@ -2411,13 +2411,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:boj-mpm-20261218@feeds.osnk
-DTSTAMP:20260702T000000Z
-LAST-MODIFIED:20260702T000000Z
-SEQUENCE:1
+DTSTAMP:20261214T005401Z
+LAST-MODIFIED:20261214T005401Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:日銀 金融政策決定会合 結果公表
-DESCRIPTION:2026年12月17日-18日開催。政策変更の有無は会合終了後に公表。総裁記者会見、長短金利、国債買入れ、ドル円、銀行株への影響に注意。
+DESCRIPTION:2026年12月17日-18日開催。政策変更の有無は会合
+ 終了後に公表。総裁記者会見、長短金利、国債買入れ
+ 、ドル円、銀行株への影響に注意。 総裁記者会見は12
+ 月18日15:30（日本時間）に配信予定。政策結果の公表時
+ 刻ではない。配信案内: https://www.boj.or.jp/about/release/sousai
+ live.htm
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2556,6 +2561,57 @@ DESCRIPTION:7272 ヤマハ発動機 期末配当の基準日は12月31日
  。権利付最終売買日12月28日、権利落日12月29日（年末の
  取引日と受渡日から確認）。1株35円は会社予想。
 URL:https://global.yamaha-motor.com/jp/news/2026/1106/result.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dividend-exdate-3436-20261229@feeds.osnk
+DTSTAMP:20261214T005401Z
+LAST-MODIFIED:20261214T005401Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:3436 SUMCO 配当権利落日
+DESCRIPTION:期末配当の基準日は2026年12月31日、権利付最終
+ 売買日は12月28日、権利落日は12月29日。11月11日付開示
+ で期末1株10円（年間20円）を予想。確定額ではない。基
+ 準日: https://www.sumcosi.com/ir/share/information.html / 国内年末
+ 売買日: https://www.click-sec.com/corp/news/info/20261204-03/
+URL:https://japanir.jp/wp-content/uploads/2026/11/3436-20261111-04.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dividend-exdate-6890-20261229@feeds.osnk
+DTSTAMP:20261214T005401Z
+LAST-MODIFIED:20261214T005401Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:6890 フェローテック 配当権利落日
+DESCRIPTION:期末配当の基準日は2026年12月31日、権利付最終
+ 売買日は12月28日、権利落日は12月29日。11月16日付開示
+ で期末1株200円（年間300円）を予想。確定額ではない。
+ 基準日: https://www.ferrotec.co.jp/ir/ir_stock_basic.php / 国内年末
+ 売買日: https://www.click-sec.com/corp/news/info/20261204-03/
+URL:https://www.ferrotec.co.jp/php/download.php?f=jp%2F20261116581162.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:corporate-action-7203-20261229-buyback-settlement@feeds.osnk
+DTSTAMP:20261214T005401Z
+LAST-MODIFIED:20261214T005401Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:7203 トヨタ自動車 自己株式公開買付け 決済開始
+DESCRIPTION:自己株式公開買付け（12月7日終了）の決済開始
+ 日。12月8日付結果開示の買付数は普通株式108\,750\,800株
+ 。市場での買付開始・株式消却・一般株主向けの配当
+ 日ではない。決済の時刻は未定。
+URL:https://global.toyota/pages/global_toyota/ir/stock/share/info_20261208.
+ pdf
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

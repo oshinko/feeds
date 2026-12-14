@@ -807,44 +807,51 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:boxing-1071015-20261231-kira-vs-vargas@feeds.osnk
-DTSTAMP:20261207T070418Z
-LAST-MODIFIED:20261207T070418Z
-SEQUENCE:0
+DTSTAMP:20261214T005401Z
+LAST-MODIFIED:20261214T005401Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:吉良 大弥 vs ファン・カルロス・バルガス
 DESCRIPTION:対象選手: 吉良 大弥 / WBA世界フライ級王座決定
  12回戦 / 興行: U-NEXT BOXING 大晦日編 / 会場: EBARA WAVE アリ
  ーナおおた / 興行開始: 13:00予定（会場案内） / 配信: U-
- NEXT 14:00予定（視聴ページ掲載。個別の試合開始時刻で
- はない） / 試合開始時刻未定。
-URL:https://prtimes.jp/main/html/rd/p/000003048.000031998.html
+ NEXT 14:00予定（日本時間。個別の試合開始時刻ではない
+ ） / 見逃し配信: 2027年2月18日23:59まで（日本時間） / 試
+ 合開始時刻未定。 / 公式配信詳細: https://help.unext.jp/info-
+ video/detail/info215c / 会場案内: https://www.watanabegym.com/schedule
+ /plan/ / 対戦発表: https://prtimes.jp/main/html/rd/p/000003048.0000319
+ 98.html
+URL:https://www.video.unext.jp/livedetail/LIV0000017309
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:boxing-483786-20261231-ioka-vs-gaballo@feeds.osnk
-DTSTAMP:20261207T070418Z
-LAST-MODIFIED:20261207T070418Z
-SEQUENCE:0
+DTSTAMP:20261214T005401Z
+LAST-MODIFIED:20261214T005401Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:井岡 一翔 vs レイマート・ガバリョ
 DESCRIPTION:対象選手: 井岡 一翔 / IBF世界バンタム級2位決
  定戦 / 興行: U-NEXT BOXING 大晦日編 / 会場: EBARA WAVE アリー
  ナおおた / 興行開始: 13:00予定（会場案内） / 配信: U-NEX
- T 14:00予定（視聴ページ掲載。個別の試合開始時刻では
- ない） / 試合開始時刻未定。
-URL:https://www.vsppromotions.com/post/five-weight-dream-a-filipino-stands-
- in-the-way
+ T 14:00予定（日本時間。個別の試合開始時刻ではない） 
+ / 見逃し配信: 2027年2月18日23:59まで（日本時間） / 試合
+ 開始時刻未定。 / 公式配信詳細: https://help.unext.jp/info-vid
+ eo/detail/info215c / 会場案内: https://www.watanabegym.com/schedule/pl
+ an/ / 対戦発表: https://www.vsppromotions.com/post/five-weight-dream-a
+ -filipino-stands-in-the-way
+URL:https://www.video.unext.jp/livedetail/LIV0000017309
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:boxing-518213-20261231-oguni-vs-santisima@feeds.osnk
-DTSTAMP:20261207T070418Z
-LAST-MODIFIED:20261207T070418Z
-SEQUENCE:0
+DTSTAMP:20261214T005401Z
+LAST-MODIFIED:20261214T005401Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:小國 以載 vs アレックス・サンティシマ・ジュニ
@@ -852,43 +859,53 @@ SUMMARY:小國 以載 vs アレックス・サンティシマ・ジュニ
 DESCRIPTION:対象選手: 小國 以載 / スーパーバンタム級8回
  戦 / 興行: U-NEXT BOXING 大晦日編 / 会場: EBARA WAVE アリーナ
  おおた / 興行開始: 13:00予定（会場案内） / 配信: U-NEXT 1
- 4:00予定（視聴ページ掲載。個別の試合開始時刻ではな
- い） / 試合開始時刻未定。
-URL:https://prtimes.jp/main/html/rd/p/000003048.000031998.html
+ 4:00予定（日本時間。個別の試合開始時刻ではない） / 
+ 見逃し配信: 2027年2月18日23:59まで（日本時間） / 試合開
+ 始時刻未定。 / 公式配信詳細: https://help.unext.jp/info-video/
+ detail/info215c / 会場案内: https://www.watanabegym.com/schedule/plan/
+  / 対戦発表: https://prtimes.jp/main/html/rd/p/000003048.000031998.htm
+ l
+URL:https://www.video.unext.jp/livedetail/LIV0000017309
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:boxing-691593-20261231-higa-vs-rondon@feeds.osnk
-DTSTAMP:20261207T070418Z
-LAST-MODIFIED:20261207T070418Z
-SEQUENCE:0
+DTSTAMP:20261214T005401Z
+LAST-MODIFIED:20261214T005401Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:比嘉 大吾 vs ヨンナイケル・ロンドン
 DESCRIPTION:対象選手: 比嘉 大吾 / 119ポンド契約8回戦 / 興
  行: U-NEXT BOXING 大晦日編 / 会場: EBARA WAVE アリーナおおた
   / 興行開始: 13:00予定（会場案内） / 配信: U-NEXT 14:00予
- 定（視聴ページ掲載。個別の試合開始時刻ではない） /
-  試合開始時刻未定。
-URL:https://prtimes.jp/main/html/rd/p/000003048.000031998.html
+ 定（日本時間。個別の試合開始時刻ではない） / 見逃
+ し配信: 2027年2月18日23:59まで（日本時間） / 試合開始時
+ 刻未定。 / 公式配信詳細: https://help.unext.jp/info-video/detail
+ /info215c / 会場案内: https://www.watanabegym.com/schedule/plan/ / 対
+ 戦発表: https://prtimes.jp/main/html/rd/p/000003048.000031998.html
+URL:https://www.video.unext.jp/livedetail/LIV0000017309
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:boxing-747308-20261231-taniguchi-vs-tba@feeds.osnk
-DTSTAMP:20261207T070418Z
-LAST-MODIFIED:20261207T070418Z
-SEQUENCE:0
+DTSTAMP:20261214T005401Z
+LAST-MODIFIED:20261214T005401Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:谷口 将隆 vs 対戦相手未定
-DESCRIPTION:対象選手: 谷口 将隆 / 出場予定。対戦相手・8
- 回戦 / 興行: U-NEXT BOXING 大晦日編 / 会場: EBARA WAVE アリー
- ナおおた / 興行開始: 13:00予定（会場案内） / 配信: U-NEX
- T 14:00予定（視聴ページ掲載。個別の試合開始時刻では
- ない） / 試合開始時刻未定。
-URL:https://www.watanabegym.com/schedule/plan/
+DESCRIPTION:対象選手: 谷口 将隆 / 出場予定。対戦相手未定
+ （会場案内では8回戦） / 興行: U-NEXT BOXING 大晦日編 / 会
+ 場: EBARA WAVE アリーナおおた / 興行開始: 13:00予定（会場
+ 案内） / 配信: U-NEXT 14:00予定（日本時間。個別の試合開
+ 始時刻ではない） / 見逃し配信: 2027年2月18日23:59まで（
+ 日本時間） / 試合開始時刻未定。 / 公式配信詳細: https:
+ //help.unext.jp/info-video/detail/info215c / 会場案内: https://www.wat
+ anabegym.com/schedule/plan/
+URL:https://www.video.unext.jp/livedetail/LIV0000017309
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
