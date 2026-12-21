@@ -2410,6 +2410,36 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:earnings-flash-3923-20261214@feeds.osnk
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Tokyo:20261214T153000
+DTEND;TZID=Asia/Tokyo:20261214T160000
+SUMMARY:3923 ラクス 11月月次売上速報
+DESCRIPTION:2027年3月期11月度の月次売上高の適時開示。連
+ 結および事業別の売上高を確認。月次数値は速報値。
+ 開示時刻15:30（日本時間）。
+URL:https://tdnet-pdf.kabutan.jp/20261214/140120261210594785.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:earnings-flash-3099-20261215@feeds.osnk
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:3099 三越伊勢丹HD 11月売上確報
+DESCRIPTION:国内百貨店の2026年11月売上確報。12月1日の速報
+ とは別の公表。公式資料の公表日は12月15日、時刻は未
+ 確認。
+URL:https://pdf.irpocket.com/C3099/xoA3/EAVq/O0i6/H8XY.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:boj-mpm-20261218@feeds.osnk
 DTSTAMP:20261214T005401Z
 LAST-MODIFIED:20261214T005401Z
@@ -2485,6 +2515,24 @@ DESCRIPTION:2026年12月17日・18日開催の金融政策決定会合に
  おける「主な意見」。日本銀行が12月28日08:50（日本時
  間）に公表予定。
 URL:https://www.boj.or.jp/mopo/mpmsche_minu/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dividend-exdate-MU-20261228@feeds.osnk
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:MU Micron 配当権利落日
+DESCRIPTION:MU Micron Technology 四半期現金配当1株0.15米ドル。
+ 米国現地12月28日が権利落日・基準日、2027年1月13日支払
+ 予定。日本時間では12月28日23:30からの米国通常取引に
+ 対応。
+URL:https://investors.micron.com/news/press-release/2026/Micron-Technology-
+ Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.a
+ spx
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2595,6 +2643,38 @@ DESCRIPTION:期末配当の基準日は2026年12月31日、権利付最終
  基準日: https://www.ferrotec.co.jp/ir/ir_stock_basic.php / 国内年末
  売買日: https://www.click-sec.com/corp/news/info/20261204-03/
 URL:https://www.ferrotec.co.jp/php/download.php?f=jp%2F20261116581162.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dividend-exdate-6723-20261229@feeds.osnk
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:6723 ルネサスエレクトロニクス 配当権利落日
+DESCRIPTION:JPXの銘柄別公表資料（12月18日公表分）で確認
+ 。12月28日が権利付き最終売買日、12月29日が権利落日、
+ 12月31日が配当基準日。1株当たり配当額は未公表。
+URL:https://www.jpx.co.jp/listing/others/ex-rights/nlsgeu000004rws9-att/202
+ 61218.xls
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dividend-exdate-9449-20261229@feeds.osnk
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:9449 GMOインターネットグループ 配当権利落日
+DESCRIPTION:JPXの銘柄別公表資料（12月18日公表分）で確認
+ 。12月28日が権利付き最終売買日、12月29日が権利落日、
+ 12月31日が配当基準日。1株当たり配当額は未公表。
+URL:https://www.jpx.co.jp/listing/others/ex-rights/nlsgeu000004rws9-att/202
+ 61218.xls
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
